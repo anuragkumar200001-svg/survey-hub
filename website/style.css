@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #6558e8;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: #6558e8;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(120deg, #171b3b, #5146c9);
+    color: white;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.tag {
+    display: inline-block;
+    color: #6558e8;
+    background: #eeecff;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero .tag {
+    background: #ffffff20;
+    color: #c9c4ff;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #b8adff;
+}
+
+.hero p {
+    color: #deddf5;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #7565ef;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.main-btn:hover,
+.submit-btn:hover {
+    background: #5544d5;
+}
+
+.container {
+    max-width: 850px;
+    margin: 75px auto;
+    padding: 0 20px;
+}
+
+.survey-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.survey-heading h2 {
+    font-size: 30px;
+    margin: 18px 0 10px;
+}
+
+.survey-heading p {
+    color: #777;
+}
+
+.survey-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 35px #17203310;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+#progress-text {
+    color: #6558e8;
+    font-weight: bold;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #ececf5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+#progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #6558e8;
+    transition: width 0.3s;
+}
+
+.question {
+    padding: 22px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.question h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.question label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 13px;
+    margin: 8px 0;
+    background: #f7f7fc;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.question label:hover {
+    background: #eeecff;
+}
+
+.question input {
+    accent-color: #6558e8;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 30px;
+    border: none;
+    background: #6558e8;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.success-message {
+    display: none;
+    text-align: center;
+    padding: 40px 10px;
+}
+
+.success-message h2 {
+    color: #6558e8;
+    margin-bottom: 15px;
+}
+
+.success-message p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #171b3b;
+    color: white;
+    line-height: 2;
+}
+
+footer p {
+    color: #b9b9ce;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .survey-card {
+        padding: 22px 16px;
+    }
+
+    .survey-heading h2 {
+        font-size: 25px;
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+}

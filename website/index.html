@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurveyHub - Online Surveys</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Survey<span>Hub.</span></div>
+            <a href="#survey" class="nav-btn">Take Survey</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">YOUR OPINION MATTERS</span>
+            <h1>Share Your Opinion.<br>
+                <span>Make An Impact.</span>
+            </h1>
+            <p>
+                Your feedback helps us understand people better
+                and create a better future.
+            </p>
+            <a href="#survey" class="main-btn">Start Survey →</a>
+        </div>
+    </section>
+
+    <main class="container" id="survey">
+
+        <div class="survey-heading">
+            <span class="tag">QUICK SURVEY</span>
+            <h2>Let's Know Your Thoughts</h2>
+            <p>Answer all the questions below.</p>
+        </div>
+
+        <div class="survey-card">
+
+            <div class="progress-info">
+                <span>Survey Progress</span>
+                <span id="progress-text">0% Completed</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <form id="survey-form">
+
+                <div class="question">
+                    <h3>1. What is your age group?</h3>
+                    <label><input type="radio" name="age" value="Under 18"> Under 18</label>
+                    <label><input type="radio" name="age" value="18-24"> 18-24</label>
+                    <label><input type="radio" name="age" value="25-34"> 25-34</label>
+                    <label><input type="radio" name="age" value="35+"> 35+</label>
+                </div>
+
+                <div class="question">
+                    <h3>2. Which technology interests you most?</h3>
+                    <label><input type="radio" name="technology" value="Artificial Intelligence"> Artificial Intelligence</label>
+                    <label><input type="radio" name="technology" value="Web Development"> Web Development</label>
+                    <label><input type="radio" name="technology" value="Cybersecurity"> Cybersecurity</label>
+                    <label><input type="radio" name="technology" value="Data Science"> Data Science</label>
+                </div>
+
+                <div class="question">
+                    <h3>3. How often do you use the internet?</h3>
+                    <label><input type="radio" name="internet" value="Daily"> Daily</label>
+                    <label><input type="radio" name="internet" value="Few times a week"> Few times a week</label>
+                    <label><input type="radio" name="internet" value="Occasionally"> Occasionally</label>
+                </div>
+
+                <div class="question">
+                    <h3>4. How would you rate your online experience?</h3>
+                    <label><input type="radio" name="experience" value="Excellent"> Excellent</label>
+                    <label><input type="radio" name="experience" value="Good"> Good</label>
+                    <label><input type="radio" name="experience" value="Average"> Average</label>
+                    <label><input type="radio" name="experience" value="Poor"> Poor</label>
+                </div>
+
+                <div class="question">
+                    <h3>5. Any suggestions? (Optional)</h3>
+                    <textarea id="suggestion"
+                        placeholder="Write your suggestions here..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Survey →
+                </button>
+
+            </form>
+
+            <div id="success-message" class="success-message">
+                <h2>Thank You! 🎉</h2>
+                <p>Your survey response has been recorded in this browser.</p>
+                <button onclick="resetSurvey()" class="main-btn">
+                    Take Another Survey
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <h3>SurveyHub.</h3>
+        <p>Every opinion makes a difference.</p>
+        <p>© 2026 SurveyHub. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

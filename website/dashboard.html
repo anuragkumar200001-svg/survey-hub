@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurveyHub Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header>
+        <h1>SurveyHub Admin</h1>
+        <button id="logout-btn">Logout</button>
+    </header>
+
+    <main>
+        <section class="stats">
+            <h2>Total Responses</h2>
+            <p id="total-responses">Loading...</p>
+        </section>
+
+       <section class="analytics">
+    <h2>Survey Analytics</h2>
+
+    <div class="chart-grid">
+        <div class="chart-card">
+            <h3>Age Distribution</h3>
+            <canvas id="ageChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Technology Preferences</h3>
+            <canvas id="technologyChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Internet Usage</h3>
+            <canvas id="internetChart"></canvas>
+        </div>
+    </div>
+
+    <button id="export-csv">Download Responses CSV</button>
+</section>
+        <section class="responses">
+            <h2>Survey Responses</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Age</th>
+                            <th>Technology</th>
+                            <th>Internet</th>
+                            <th>Experience</th>
+                            <th>Suggestion</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="responses-table">
+                        <tr>
+                            <td colspan="6">Loading responses...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="dashboard.js"></script>
+</body>
+</html>
